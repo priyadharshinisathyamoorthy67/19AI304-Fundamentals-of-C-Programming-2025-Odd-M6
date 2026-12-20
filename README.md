@@ -38,7 +38,8 @@ To develop a C program using the static storage class in a function with a param
 
 
 # Output:
-<img width="686" height="135" alt="Screenshot 2026-12-20 134258" src="https://github.com/user-attachments/assets/2cbce6d3-0eaa-4b84-b3fd-a7421178d889" />
+<img width="478" height="111" alt="Screenshot 2026-12-20 140400" src="https://github.com/user-attachments/assets/723fddf4-1ee0-441e-895f-1d1e61a8df5b" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
