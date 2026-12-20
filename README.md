@@ -33,7 +33,13 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+<img width="862" height="607" alt="Screenshot 2026-12-20 134147" src="https://github.com/user-attachments/assets/fcfa1b25-2738-4d40-97de-556c965cd511" />
+<img width="853" height="86" alt="Screenshot 2026-12-20 134218" src="https://github.com/user-attachments/assets/281a5278-969a-42a0-9582-2c3354f48b73" />
+
+
 # Output:
+<img width="686" height="135" alt="Screenshot 2026-12-20 134258" src="https://github.com/user-attachments/assets/2cbce6d3-0eaa-4b84-b3fd-a7421178d889" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -79,7 +85,17 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="861" height="600" alt="Screenshot 2026-12-20 134558" src="https://github.com/user-attachments/assets/8bf045be-86ec-4c45-9b4c-ca39d7d7677e" />
+<img width="854" height="550" alt="Screenshot 2026-12-20 134617" src="https://github.com/user-attachments/assets/1dbba7fa-21e4-4102-a7c7-16b6c31ce857" />
+<img width="855" height="610" alt="Screenshot 2026-12-20 134637" src="https://github.com/user-attachments/assets/2b6a30c2-24eb-4360-a336-2ae0fe552254" />
+<img width="842" height="196" alt="Screenshot 2026-12-20 134648" src="https://github.com/user-attachments/assets/5dd035c8-cfa5-4c2f-a720-6fdc33d19b11" />
+
+
+
+
 # Output:
+<img width="336" height="247" alt="Screenshot 2026-12-20 134711" src="https://github.com/user-attachments/assets/35e9be32-4d26-435d-9c1d-2e75463fe08c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -123,7 +139,15 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="869" height="628" alt="Screenshot 2026-12-20 135149" src="https://github.com/user-attachments/assets/8b848048-7508-4c3d-9eca-962196057034" />
+<img width="851" height="604" alt="Screenshot 2026-12-20 135210" src="https://github.com/user-attachments/assets/668f3419-e923-48c1-ad4f-16aaedee39b0" />
+<img width="865" height="407" alt="Screenshot 2026-12-20 135222" src="https://github.com/user-attachments/assets/c1992de2-3a98-45de-b854-9ac164b4d62a" />
+
+
+
 # Output:
+<img width="411" height="463" alt="Screenshot 2026-12-20 135232" src="https://github.com/user-attachments/assets/9f6406d4-8b5b-4b11-9957-aa87e82ec6e3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -166,7 +190,15 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+<img width="859" height="613" alt="Screenshot 2026-12-20 135610" src="https://github.com/user-attachments/assets/34494549-be1b-42be-ad0a-2001da5b5699" />
+<img width="847" height="606" alt="Screenshot 2026-12-20 135627" src="https://github.com/user-attachments/assets/2c93741c-b74c-4e1a-b801-8b221bd5c85b" />
+<img width="849" height="193" alt="Screenshot 2026-12-20 135638" src="https://github.com/user-attachments/assets/9c55a168-b1b6-4fcc-9f0a-d59e2fd9394d" />
+
+
+
 # Output:
+<img width="602" height="213" alt="Screenshot 2026-12-20 135654" src="https://github.com/user-attachments/assets/6c61aa32-fa60-4103-ad56-5220b03a9a08" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -202,7 +234,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="862" height="592" alt="Screenshot 2026-12-20 140110" src="https://github.com/user-attachments/assets/6483bded-049d-48e0-88af-92092d2b7217" />
+
 # Output:
+<img width="405" height="113" alt="Screenshot 2026-12-20 140116" src="https://github.com/user-attachments/assets/f1bf799a-f764-40a2-9bb9-1a0caadf0b95" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
